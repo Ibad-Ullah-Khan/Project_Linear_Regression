@@ -61,17 +61,18 @@ The project includes data preprocessing, handling missing values, categorical fe
 
 ## Machine Learning Workflow
 
-1. Data Loading
-2. Data Inspection
-3. Missing Value Handling
-4. Feature Encoding
+1. Import Libraries
+2. Data Loading
+3. Data Inspection
+4. Missing Value Handling
 5. Feature and Target Separation
 6. Train-Test Split
-7. Linear Regression Model Training
-8. Prediction
-9. Model Evaluation
-10. Visualization
-11. Result Interpretation
+7. Feature Encoding (One-Hot Encoding)
+8. Linear Regression Model Training
+9. Prediction
+10. Model Evaluation
+11. Visualization
+12. Result Interpretation
 
 ---
 
